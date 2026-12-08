@@ -18,15 +18,6 @@ spec:
         - name: {{ .Chart.Name }}
           image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
           imagePullPolicy: {{ .Values.image.pullPolicy }}
-          env:
-            - name: PID_FILE
-              value: "{{ .Values.env.PID_FILE }}"
-            - name: LOG_FILE
-              value: "{{ .Values.env.LOG_FILE }}"
-            - name: WORK_DIR
-              value: "{{ .Values.env.WORK_DIR }}"
-            - name: UMASK
-              value: "{{ .Values.env.UMASK }}"
           ports:
             - containerPort: 8888
           resources:

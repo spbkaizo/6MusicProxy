@@ -5,11 +5,6 @@ image:
   pullPolicy: IfNotPresent
   tag: "main"
 
-env:
-  PID_FILE: /var/run/6musicproxy.pid
-  LOG_FILE: /var/log/6musicproxy.log
-  WORK_DIR: /var/empty/
-  UMASK: 022
 
 service:
   type: ClusterIP
